@@ -3,19 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Learn more about Ammar Malik, his background, skills, and experience">
+    <meta name="description" content="Learn more about Ammar Malik, his background, skills, and experience as a web developer. Discover his journey and expertise in creating modern web applications.">
+    <meta name="keywords" content="about, web developer, skills, experience, portfolio, HTML, CSS, JavaScript">
+    <meta name="author" content="Ammar Malik">
     <title>About | Ammar Malik</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
 </head>
 <body>
     <header>
-        <nav>
+        <nav role="navigation" aria-label="Main navigation">
             <div class="container">
                 <h1 class="logo">Ammar Malik</h1>
                 <ul class="nav-links">
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
+                    <li><a href="about.html" aria-current="page">About</a></li>
                     <li><a href="projects.html">Projects</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
@@ -31,18 +33,18 @@
             </div>
         </section>
 
-        <section class="about-content">
+        <section class="about-content" aria-labelledby="about-heading">
             <div class="container">
                 <div class="about-text">
-                    <h2>My Journey</h2>
+                    <h2 id="about-heading">My Journey</h2>
                     <p>Hello! I'm Ammar Malik, a passionate developer with expertise in creating modern web applications. My journey in technology began several years ago, and I've been continuously learning and growing ever since.</p>
                     
                     <p>I specialize in front-end development with a strong foundation in HTML, CSS, and JavaScript. I enjoy creating responsive, accessible, and user-friendly interfaces that provide exceptional user experiences.</p>
                     
                     <p>Throughout my career, I've worked on various projects ranging from small business websites to complex web applications. Each project has taught me valuable lessons and helped me refine my skills.</p>
                     
-                    <h2>Skills & Expertise</h2>
-                    <ul class="skills-list">
+                    <h3>Skills & Expertise</h3>
+                    <ul class="skills-list" role="list">
                         <li>HTML5 & Semantic Markup</li>
                         <li>CSS3 & Responsive Design</li>
                         <li>JavaScript & ES6+</li>

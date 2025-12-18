@@ -18,6 +18,25 @@ body {
     padding: 0 20px;
 }
 
+/* Screen reader only class */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Focus styles for accessibility */
+*:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
 /* Header and Navigation */
 header {
     background-color: #fff;
@@ -93,7 +112,8 @@ nav {
     cursor: pointer;
 }
 
-.btn:hover {
+.btn:hover,
+.btn:focus {
     transform: translateY(-3px);
     box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
@@ -111,7 +131,8 @@ nav {
     margin-left: 1rem;
 }
 
-.btn-outline:hover {
+.btn-outline:hover,
+.btn-outline:focus {
     background-color: #007bff;
     color: #fff;
 }
@@ -122,9 +143,22 @@ nav {
     background-color: #fff;
 }
 
+.feature {
+    text-align: center;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
 
+.feature:hover {
+    transform: translateY(-10px);
+}
 
-
+.feature h2 {
+    color: #007bff;
+    margin-bottom: 1rem;
+}
 
 
 
@@ -250,7 +284,8 @@ nav {
     text-decoration: none;
 }
 
-.social-links a:hover {
+.social-links a:hover,
+.social-links a:focus {
     text-decoration: underline;
 }
 

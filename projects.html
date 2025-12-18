@@ -3,20 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore Ammar Malik's projects and portfolio of web development work">
+    <meta name="description" content="Explore Ammar Malik's projects and portfolio of web development work. View demos and source code for various web applications and websites.">
+    <meta name="keywords" content="projects, portfolio, web development, demos, HTML, CSS, JavaScript, React, Vue">
+    <meta name="author" content="Ammar Malik">
     <title>Projects | Ammar Malik</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
 </head>
 <body>
     <header>
-        <nav>
+        <nav role="navigation" aria-label="Main navigation">
             <div class="container">
                 <h1 class="logo">Ammar Malik</h1>
                 <ul class="nav-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
-                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="projects.html" aria-current="page">Projects</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>
@@ -31,11 +33,12 @@
             </div>
         </section>
 
-        <section class="projects-grid">
+        <section class="projects-grid" aria-labelledby="projects-heading">
             <div class="container">
+                <h2 id="projects-heading" class="sr-only">My Projects</h2>
                 <div class="project-card">
                     <div class="project-image">
-                        <div class="placeholder-image">
+                        <div class="placeholder-image" role="img" aria-label="E-Commerce Website project screenshot">
                             <p>Project 1</p>
                         </div>
                     </div>
