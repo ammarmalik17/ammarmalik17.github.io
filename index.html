@@ -10,11 +10,11 @@
 </head>
 <body>
     <header>
-        <nav>
+        <nav role="navigation" aria-label="Main navigation">
             <div class="container">
                 <h1 class="logo">Ammar Malik</h1>
                 <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="projects.html">Projects</a></li>
                     <li><a href="contact.html">Contact</a></li>
@@ -32,18 +32,19 @@
             </div>
         </section>
 
-        <section class="features">
+        <section class="features" aria-labelledby="features-heading">
             <div class="container">
+                <h2 id="features-heading" class="sr-only">My Skills</h2>
                 <div class="feature">
-                    <h2>Web Development</h2>
+                    <h3>Web Development</h3>
                     <p>Creating responsive and modern websites with the latest technologies.</p>
                 </div>
                 <div class="feature">
-                    <h2>UI/UX Design</h2>
+                    <h3>UI/UX Design</h3>
                     <p>Designing intuitive and engaging user experiences.</p>
                 </div>
                 <div class="feature">
-                    <h2>Problem Solving</h2>
+                    <h3>Problem Solving</h3>
                     <p>Finding creative solutions to complex technical challenges.</p>
                 </div>
             </div>
